@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "doi": "",
+    "title": "Industrial Ontology Foundry (IOF) Core Ontology",
+    "publication_date": "2026-09-03",
+    "description": "The IOF Core Ontology contains notions found to be common across multiple manufacturing domains. This file is an RDF implementation of these notions. The ontology utilizes the Basic Formal Ontology or BFO as a top-level ontology but also borrows terms from various domain-independent or mid-level ontologies. The purpose of the ontology is to serve as a foundation for ensuring consistency and interoperability across various domain-specific reference ontologies the IOF publishes.",
+    "license": {
+      "id": "MIT",
+      "url": "http://opensource.org/licenses/MIT"
+    },
+    "creators": [
+      {
+        "name": "Ana Teresa Correia, Institut fuer angewandte Systemtechnik Bremen GmbH (ATB-Bremen)"
+      },
+      {
+        "name": "Arkopaul Sarkar, Université de Technologie Tarbes Occitanie Pyrénées"
+      },
+      {
+        "name": "Barry Smith, University at Buffalo"
+      },
+      {
+        "name": "Boonserm Kulvatunyou, National Institute of Standards and Technology (NIST)"
+      },
+      {
+        "name": "Chris Will, National Center for Ontological Research (NCOR)"
+      },
+      {
+        "name": "Dusan Sormaz, Ohio University"
+      },
+      {
+        "name": "Elisa Kendall, Thematix Partners LLC"
+      },
+      {
+        "name": "Farhad Ameri, Texas State University"
+      },
+      {
+        "name": "Jim Logan, Ontogenesis Solutions, LLC"
+      },
+      {
+        "name": "Melinda Hodkiewicz, University of Western Australia"
+      },
+      {
+        "name": "Milos Drobnjakovic, National Institute of Standards and Technology (NIST)"
+      },
+      {
+        "name": "Will Sobel, W. V. Sobel LLC"
+      }
+    ],
+    "version": "Release_202603",
+    "access_right": "open",
+    "resource_type": {
+      "type": "dataset"
+    },
+    "relations": {},
+    "keywords": [],
+    "language": "en",
+    "publisher": "Industrial Ontology Foundry",
+    "landing_page": "https://github.com/iofoundry/ontology",
+    "spec_page": "https://spec.industrialontologies.org/ontology/core/Core/"
+  },
+  "files": [
+    {
+      "key": "core/Core.rdf"
+    }
+  ]
+}

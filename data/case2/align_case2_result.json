@@ -1,0 +1,113 @@
+{
+  "artifact": "data/IOF-Core.rdf",
+  "reference": "data/rgom.owl",
+  "metric": "directional local-name coverage (no gold alignment)",
+  "class": {
+    "label": "class",
+    "n_artifact": 90,
+    "n_reference": 58,
+    "strategies": {
+      "exact": {
+        "matched": 3,
+        "P": 0.0333,
+        "R": 0.0517,
+        "F": 0.0405,
+        "pairs": [
+          {
+            "artifact": "Container",
+            "reference": "Container",
+            "sim": 1.0
+          },
+          {
+            "artifact": "ManufacturingProcess",
+            "reference": "ManufacturingProcess",
+            "sim": 1.0
+          },
+          {
+            "artifact": "Supplier",
+            "reference": "Supplier",
+            "sim": 1.0
+          }
+        ]
+      },
+      "normalized": {
+        "matched": 3,
+        "P": 0.0333,
+        "R": 0.0517,
+        "F": 0.0405
+      },
+      "fuzzy@0.90": {
+        "matched": 3,
+        "P": 0.0333,
+        "R": 0.0517,
+        "F": 0.0405
+      },
+      "fuzzy@0.85": {
+        "matched": 3,
+        "P": 0.0333,
+        "R": 0.0517,
+        "F": 0.0405
+      },
+      "fuzzy@0.80": {
+        "matched": 4,
+        "P": 0.0444,
+        "R": 0.069,
+        "F": 0.0541
+      }
+    }
+  },
+  "property": {
+    "label": "property",
+    "n_artifact": 85,
+    "n_reference": 127,
+    "strategies": {
+      "exact": {
+        "matched": 3,
+        "P": 0.0353,
+        "R": 0.0236,
+        "F": 0.0283,
+        "pairs": [
+          {
+            "artifact": "hasCapability",
+            "reference": "hasCapability",
+            "sim": 1.0
+          },
+          {
+            "artifact": "hasFunction",
+            "reference": "hasFunction",
+            "sim": 1.0
+          },
+          {
+            "artifact": "hasOutput",
+            "reference": "hasOutput",
+            "sim": 1.0
+          }
+        ]
+      },
+      "normalized": {
+        "matched": 3,
+        "P": 0.0353,
+        "R": 0.0236,
+        "F": 0.0283
+      },
+      "fuzzy@0.90": {
+        "matched": 3,
+        "P": 0.0353,
+        "R": 0.0236,
+        "F": 0.0283
+      },
+      "fuzzy@0.85": {
+        "matched": 3,
+        "P": 0.0353,
+        "R": 0.0236,
+        "F": 0.0283
+      },
+      "fuzzy@0.80": {
+        "matched": 4,
+        "P": 0.0471,
+        "R": 0.0315,
+        "F": 0.0377
+      }
+    }
+  }
+}

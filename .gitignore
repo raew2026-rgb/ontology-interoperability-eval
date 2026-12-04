@@ -1,0 +1,19 @@
+# Runtime inputs (downloaded, not bundled)
+data/*.owl
+data/*.json
+data/rgom.owl
+data/10-Days-KGs.owl
+data/zenodo_record.json
+
+# Generated results
+data/*_signature.json
+data/fair_score_result.json
+
+# Case 2 (IOF Core) bundled inputs and pre-computed outputs — kept for reproducibility
+!data/case2/
+!data/case2/*.json
+!data/case2/*.rdf
+
+# Python
+__pycache__/
+*.pyc

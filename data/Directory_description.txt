@@ -1,0 +1,5 @@
+The data relating to the production of football for 10 days, 20 days, and 30 days are stored in owl extension files named d10, d20, and d30, respectively. The files include the data related to the production lines such as the process performed by machines, the time at which the process is started and finished, etc. Additionally, there are five queries present in text files with query 1 to query 5. The queries reflect the information needed by production line engineers on daily basis.  
+
+To replicate the results, you can download any of the owl files and upload them to a virtuoso server. If you don't have a virtuoso server on your system, you would need to install one first. Once the dataset is uploaded to the virtuoso server, you can copy and paste the queries into the query section to obtain the desired results. 
+
+Alternatively, you can import the data file in python or java and convert the queries to the corresponding programming language syntax and execute it to replicate the results.

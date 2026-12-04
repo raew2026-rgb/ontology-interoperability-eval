@@ -1,0 +1,88 @@
+{
+  "overall_percent": 53.3,
+  "total_pass": 8,
+  "total_metrics": 15,
+  "dimension_scores": {
+    "F": 20.0,
+    "A": 100.0,
+    "I": 0.0,
+    "R": 100.0
+  },
+  "metrics": {
+    "FsF-F1-01D": {
+      "principle": "F",
+      "pass": false,
+      "evidence": "no DOI found"
+    },
+    "FsF-F1-02D": {
+      "principle": "F",
+      "pass": false,
+      "evidence": "no PID"
+    },
+    "FsF-F2-01M": {
+      "principle": "F",
+      "pass": false,
+      "evidence": "core elements present 5/7: {'creator': True, 'title': True, 'data_identifier': False, 'publisher': True, 'publication_date': True, 'summary': True, 'keywords': False}"
+    },
+    "FsF-F3-01M": {
+      "principle": "F",
+      "pass": false,
+      "evidence": "missing"
+    },
+    "FsF-F4-01M": {
+      "principle": "F",
+      "pass": true,
+      "evidence": "structured metadata retrievable via repository API or embedded RDF/XML ontology header"
+    },
+    "FsF-A1-01M": {
+      "principle": "A",
+      "pass": true,
+      "evidence": "access_right=open"
+    },
+    "FsF-A2-01M": {
+      "principle": "A",
+      "pass": true,
+      "evidence": "repository provides persistent hosting of metadata independent of bulk-file availability (Zenodo TDR / versioned GitHub release)"
+    },
+    "FsF-I1-01M": {
+      "principle": "I",
+      "pass": false,
+      "evidence": "metadata is JSON (not RDF/OWL); data content is OWL/RDF (Turtle), but this metric targets metadata"
+    },
+    "FsF-I1-02M": {
+      "principle": "I",
+      "pass": false,
+      "evidence": "no controlled vocabulary / ontology terms found in metadata (no keywords field, no ontology references)"
+    },
+    "FsF-I3-01M": {
+      "principle": "I",
+      "pass": false,
+      "evidence": "no related identifiers"
+    },
+    "FsF-R1-01MD": {
+      "principle": "R",
+      "pass": true,
+      "evidence": "description length=481 chars"
+    },
+    "FsF-R1.1-01M": {
+      "principle": "R",
+      "pass": true,
+      "evidence": "license=MIT (SPDX/MIT)"
+    },
+    "FsF-R1.2-01M": {
+      "principle": "R",
+      "pass": true,
+      "evidence": "creators=['Ana Teresa Correia, Institut fuer angewandte Systemtechnik Bremen GmbH (ATB-Bremen)', 'Arkopaul Sarkar, Université de Technologie Tarbes Occitanie Pyrénées', 'Barry Smith, University at Buffalo', 'Boonserm Kulvatunyou, National Institute of Standards and Technology (NIST)', 'Chris Will, National Center for Ontological Research (NCOR)', 'Dusan Sormaz, Ohio University', 'Elisa Kendall, Thematix Partners LLC', 'Farhad Ameri, Texas State University', 'Jim Logan, Ontogenesis Solutions, LLC', 'Melinda Hodkiewicz, University of Western Australia', 'Milos Drobnjakovic, National Institute of Standards and Technology (NIST)', 'Will Sobel, W. V. Sobel LLC'], publication_date=2026-09-03"
+    },
+    "FsF-R1.3-01M": {
+      "principle": "R",
+      "pass": true,
+      "evidence": "metadata follows a community schema (Zenodo: DataCite Metadata Schema; IOF-Core: RDF/XML with dcterms ontology header)"
+    },
+    "FsF-R1.3-02D": {
+      "principle": "R",
+      "pass": true,
+      "evidence": "file formats=['rdf']; RDF/OWL serializations accepted: ['jsonld', 'n3', 'nt', 'owl', 'rdf', 'trig', 'ttl', 'xml']"
+    }
+  }
+}
